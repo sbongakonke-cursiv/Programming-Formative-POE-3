@@ -1,0 +1,25 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace RaceDay.Models
+{
+    public class Category
+    {
+        [Key]
+        public int CategoryId { get; set; }
+        
+        [Required]
+        public int EventId { get; set; }
+        
+        [Required, MaxLength(50)]
+        public string Name { get; set; } = string.Empty; // e.g., 10km Run, 42km Marathon
+        
+        [Required]
+        public decimal Distance { get; set; } // in km
+        
+        [Required]
+        public decimal Fee { get; set; }
+        
+        [Required]
+        public int MaxCapacity { get; set; }
+    }
+}
