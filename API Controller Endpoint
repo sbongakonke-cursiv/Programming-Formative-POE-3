@@ -26,3 +26,4 @@ public async Task<IActionResult> CreateEvent([FromForm] CreateEventDto dto, IFor
 
     return CreatedAtAction(nameof(GetEventById), new { id = eventEntity.EventId }, eventEntity);
 }
+
